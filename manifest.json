@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "B站/抖音/YouTube倍速插件",
+  "version": "1.2.0",
+  "description": "F8快捷键切换B站、抖音和YouTube倍速（1.0x/2.0x），仅触发平台原生倍速，避免音调问题",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.bilibili.com/*",
+        "https://www.douyin.com/*",
+        "*://*.youtube.com/*",
+        "*://*.youtu.be/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
